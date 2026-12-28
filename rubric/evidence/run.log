@@ -1,0 +1,27 @@
+environment ["2026-12-28T22:27:23.721022+08:00", "Windows", "10", "3.13.3", "v22.23.1"]
+fresh_files {"core.js": "92dfc632e674a4a7a9472bd09e4b1025ae3c02d713f645090f6c85fbea31c60c", "data.js": "51abaa17bd6e93e8814f2294c4a5b0fa834af1ef8442c5f3f27e85f74624efd9", "index.html": "e866b9bd9960b59d8342384a92d539a450778bf09089133ce44dd8309d198330", "README.md": "ef8da179973ff9c7e30413517574ae2f09f02c0c2e7e1577da6118116372e120", "serve.mjs": "9e2491bd7174d8f3a21905e5198a7520d566c118b631d33f469f7d1f5c0248bf", "style.css": "11ae048fdef49bf2e53ebeb1a8b5b12702d58904de0967f5562f3dbf91630f8f", "viewer.js": "4f6f77b395713c01a14a8be4eaf80c590131cd34c3ad8b2988ec6c9bb8a4ae1a"}
+node serve.mjs "[运行时回环地址已隐去]"
+Chromium "161.0.8219.4"
+start {"actual": ["P03", 1000, true], "pass": true}
+overlay_front {"actual": {"design": [90, 108, 900, 610], "render": [90, 108, 900, 610], "delta": [0, 0, 0, 0], "iou": 0.9419271538550814, "activeRow": [1012, 364, 257, 40]}, "pass": true}
+projection {"actual": [[[500, 697.9999694824219], [649.9999694824219, 697.9999694824219]], 149.99996948242188, true, false], "pass": true}
+geometry_scale {"actual": 810, "pass": true}
+overlay_iso {"actual": {"design": [152, 63, 851, 640], "render": [152, 63, 851, 640], "delta": [0, 0, 0, 0], "iou": 0.9565082386956544, "activeRow": [1012, 364, 257, 40]}, "pass": true}
+overlay_end {"actual": {"design": [500, 108, 700, 610], "render": [500, 108, 700, 610], "delta": [0, 0, 0, 0], "iou": 0.9936805466398482, "activeRow": [1012, 364, 257, 40]}, "pass": true}
+short_view {"actual": [1000, 149.99996948242188], "pass": true}
+pick_and_blank {"actual": ["P03", "P04", "P04"], "pass": true}
+hidden {"actual": ["P04\n传动轴\n已隐藏\n\n材质\n不锈钢\n\n轴向范围\n-133 至 200 mm", "P07"], "pass": true}
+edge_pick {"actual": ["P01", "P01", "P03"], "pass": true}
+drag_depth {"actual": 35, "pass": true}
+depth_limits {"actual": [["95", "P06"], ["-95", "P03"], "1", "1", "0"], "pass": true}
+narrow {"actual": ["P05", "11", 1, 390, "P05\n机械密封\n\n材质\n石墨 / 铜合金\n\n轴向范围\n-56 至 8 mm"], "pass": true}
+back_to_desktop {"actual": ["P05", "11", "P02"], "pass": true}
+zoom {"actual": ["160%", "60%"], "pass": true}
+reset {"actual": ["0", "P03", "true", 0, "100%", "主视"], "pass": true}
+reset_image {"actual": "12b3bef59cd27147d2a3aaee30fa12c26bc0bcea47989b6cee425fdbcc90645a", "pass": true}
+export {"actual": [92718, 1000, 720], "pass": true}
+offline_file {"actual": "P04", "pass": true}
+no_webgl_simulation {"actual": "三维视图不可用，请启用 WebGL 或使用支持 WebGL 的浏览器重新加载。", "pass": true}
+console_warnings ["[.WebGL-0x26e4003baa00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels", "[.WebGL-0x26e4003baa00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels", "[.WebGL-0x26e4003baa00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels", "[.WebGL-0x26e4003baa00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"]
+console_and_external {"actual": [[], []], "pass": true}
+COMPLETE

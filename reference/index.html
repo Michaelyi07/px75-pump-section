@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>轴见 · PX-75 离心泵装配</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" fill="#103749"/><path d="m18 5 12 7v13l-12 7-12-7V12Z" stroke="white" stroke-width="1.6" fill="none"/><path d="M7 12l11 7 11-7M18 19v12" stroke="white" stroke-width="1.6" fill="none"/><path d="m12 9 12 7v10l-4 2V18L9 11" fill="#ff994f"/></svg>轴见</div>
+ <h1>PX-75 <i>/</i> <span>离心泵装配</span></h1>
+ <div class="spacer"></div>
+ <span class="ortho"><b data-icon="box"></b>正交投影</span>
+ <button id="save" title="导出视图 PNG" aria-label="导出视图 PNG"><b data-icon="download"></b><span>导出视图</span></button>
+ <button id="reset"><b data-icon="reset"></b>全部复位</button>
+</header>
+<main>
+ <section id="stage" aria-label="三维装配视口">
+  <canvas id="model" aria-label="离心泵模型，拖动旋转、单击选件"></canvas>
+  <svg id="notes" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+  <nav id="views" class="float" aria-label="标准视角">
+   <button data-view="0"><b data-icon="front"></b>主视</button>
+   <button data-view="1"><b data-icon="box"></b>轴测</button>
+   <button data-view="2"><b data-icon="end"></b>端视</button>
+  </nav>
+  <div class="float zoom"><button id="less" aria-label="缩小">−</button><button id="ratio" title="缩放至 100%">100%</button><button id="more" aria-label="放大">+</button></div>
+  <div id="sectionTag"></div>
+  <div id="error" role="alert" hidden>三维视图不可用，请启用 WebGL 或使用支持 WebGL 的浏览器重新加载。</div>
+ </section>
+ <aside>
+  <section class="cut">
+   <div class="line"><h2><b data-icon="slice"></b>剖切平面</h2><button id="toggle" role="switch" aria-label="启用剖切" aria-checked="true"></button></div>
+   <div class="line depth"><label for="depth">Z 轴深度</label><div class="step"><button id="dec" aria-label="深度减一">−</button><input id="depth" type="number" step="1" min="-95" max="95" value="0"><button id="inc" aria-label="深度加一">+</button></div><small>mm</small></div>
+   <input type="range" aria-label="Z 轴剖切深度" id="range" min="-95" max="95" value="0">
+   <div class="line ticks"><span>−95</span><span>0</span><span>+95</span></div>
+  </section>
+  <section class="tree">
+   <div class="line"><h2><b data-icon="tree"></b>装配树 <small>08</small></h2><button id="show">全部显示</button></div>
+   <div id="parts"></div>
+  </section>
+  <section id="detail" aria-live="polite"></section>
+ </aside>
+</main>
+<footer><strong><em></em> WebGL</strong><span>拖动旋转　 ·　 滚轮缩放　 ·　 单击选件</span><div class="spacer"></div><span>单位　mm　　 / 　　PX-75</span></footer>
+<script src="data.js"></script>
+<script src="core.js"></script>
+<script src="viewer.js"></script>
+</body>
+</html>
